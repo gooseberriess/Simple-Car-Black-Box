@@ -1,0 +1,9 @@
+*
+!.gitignore
+!/Makefile
+!/README.md
+!/*.c
+!/*.h
+!/nbproject/
+!/nbproject/configurations.xml
+!/nbproject/project.xml
